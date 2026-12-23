@@ -31,4 +31,4 @@ mkdirSync(outputDir, { recursive: true });
 writeFileSync(join(outputDir, "entry.txt"), ENTRY + "\n", "utf8");
 
 console.log(ENTRY);
-console.log(`(${ENTRY.length} chars, pitched in one breath, prizes pending)`);
+console.log(`(${ENTRY.length} chars, pitched in one breath, prize pending)`);
